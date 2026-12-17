@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #ff7a18;
+  --color-brand-orange-hover: #e56a0e;
+  --color-brand-blue: #1e88e5;
+  --color-brand-blue-alt: #1c7ff9;
+  --color-footer-brown: #61412c;
+  --color-surface-muted: #f3f4f6;
+  --color-surface-page: #f0f0f0;
+  --color-ink-primary: #1f2937;
+  --color-ink-secondary: #3b4758;
+  --color-ink-muted: #6b7280;
+
+  --font-brand: "Island Moments", cursive;
+  --font-sans: "Inter", sans-serif;
+  --font-jost: "Jost", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
